@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-data — Prashanth P | Prashanth.dev</title>
+    <meta name="description" content="Personal Bio-data of Prashanth P, Computer Science and Engineering student.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="biodata">
+    <header class="p-header no-print">
+        <div class="container p-nav-bar">
+            <a href="index.html" class="p-brand" aria-label="Prashanth.dev Home">
+                <span class="p-logo-hex">P</span>
+                <div>
+                    <span class="p-brand-name">Prashanth.dev</span>
+                    <span class="p-brand-sub">Prashanth P &bull; CSE</span>
+                </div>
+            </a>
+
+            <button type="button" class="p-burger" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="primaryNav">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="p-nav" id="primaryNav" aria-label="Main Navigation">
+                <a href="index.html" class="p-nav-link" data-nav="home">Home</a>
+                <a href="resume.html" class="p-nav-link" data-nav="resume">Resume</a>
+                <a href="biodata.html" class="p-nav-link" data-nav="biodata">Bio-data</a>
+                <a href="contact.html" class="p-nav-link" data-nav="contact">Contact</a>
+                <a href="resume.html?print=1" class="p-nav-btn">Print Resume PDF</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="p-page-main">
+        <div class="container">
+            <div class="p-toolbar no-print">
+                <div>
+                    <span class="p-eyebrow">Personal Particulars</span>
+                    <h1>Bio-data</h1>
+                </div>
+                <div class="p-btn-row">
+                    <button type="button" id="printBiodataBtn" class="btn btn-cyan">Print Bio-data</button>
+                    <a href="resume.html" class="btn btn-dark-outline">View Resume</a>
+                </div>
+            </div>
+
+            <article class="p-sheet">
+                <header class="b-header">
+                    <div>
+                        <h2>Personal Bio-data</h2>
+                        <p>B.E. Computer Science &amp; Engineering &bull; USN: 1MV24CS148</p>
+                    </div>
+                    <img src="images/profile-placeholder.svg" alt="Prashanth P Monogram" width="88" height="88" class="b-photo">
+                </header>
+
+                <dl class="b-table">
+                    <div class="b-row"><dt>Full Name</dt><dd>Prashanth P</dd></div>
+                    <div class="b-row"><dt>USN</dt><dd>1MV24CS148</dd></div>
+                    <div class="b-row"><dt>Date of Birth</dt><dd><span class="editable-pill" contenteditable="true">[DD / MM / YYYY — Click to edit]</span></dd></div>
+                    <div class="b-row"><dt>Gender</dt><dd><span class="editable-pill" contenteditable="true">[Click to specify]</span></dd></div>
+                    <div class="b-row"><dt>Nationality</dt><dd><span class="editable-pill" contenteditable="true">[Click to specify]</span></dd></div>
+                    <div class="b-row"><dt>Languages Known</dt><dd><span class="editable-pill" contenteditable="true">[English, Kannada, Hindi — Click to edit]</span></dd></div>
+                    <div class="b-row"><dt>Current Location</dt><dd>Bengaluru, Karnataka, India</dd></div>
+                    <div class="b-row"><dt>Residential Address</dt><dd><span class="editable-pill" contenteditable="true">[Click to add address]</span></dd></div>
+                    <div class="b-row"><dt>Email</dt><dd><a href="mailto:prashu333999@gmail.com">prashu333999@gmail.com</a></dd></div>
+                    <div class="b-row"><dt>Phone Number</dt><dd><span class="editable-pill" contenteditable="true">[Click to add phone]</span></dd></div>
+                    <div class="b-row"><dt>Hobbies</dt><dd><span class="editable-pill" contenteditable="true">[Click to specify]</span></dd></div>
+                    <div class="b-row"><dt>Personal Interests</dt><dd>Python Programming, Artificial Intelligence, Web Development, Problem Solving</dd></div>
+                </dl>
+
+                <section class="b-declaration">
+                    <h3>Declaration</h3>
+                    <p>I hereby declare that all details furnished above are true and accurate to the best of my knowledge and belief.</p>
+                    <div class="b-sig-row">
+                        <div>
+                            <p><strong>Place:</strong> Bengaluru, Karnataka</p>
+                            <p><strong>Date:</strong> <span class="js-today-date"></span></p>
+                        </div>
+                        <div class="b-sig-box">
+                            <div class="b-sig-line">Prashanth P</div>
+                            <span>Signature</span>
+                        </div>
+                    </div>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <footer class="p-footer no-print">
+        <div class="container p-footer-inner">
+            <div><strong>Prashanth P</strong> &mdash; Exploring Code, Intelligence &amp; Web Systems.</div>
+            <div class="p-footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>&copy; <span class="js-current-year">2026</span> Prashanth P.</div>
+        </div>
+    </footer>
+
+    <button type="button" id="scrollTopBtn" class="p-scroll-top no-print" aria-label="Scroll to top">&uarr;</button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Prashanth P | Prashanth.dev</title>
+    <meta name="description" content="Contact details and message form for Prashanth P.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+    <header class="p-header no-print">
+        <div class="container p-nav-bar">
+            <a href="index.html" class="p-brand" aria-label="Prashanth.dev Home">
+                <span class="p-logo-hex">P</span>
+                <div>
+                    <span class="p-brand-name">Prashanth.dev</span>
+                    <span class="p-brand-sub">Prashanth P &bull; CSE</span>
+                </div>
+            </a>
+
+            <button type="button" class="p-burger" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="primaryNav">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="p-nav" id="primaryNav" aria-label="Main Navigation">
+                <a href="index.html" class="p-nav-link" data-nav="home">Home</a>
+                <a href="resume.html" class="p-nav-link" data-nav="resume">Resume</a>
+                <a href="biodata.html" class="p-nav-link" data-nav="biodata">Bio-data</a>
+                <a href="contact.html" class="p-nav-link" data-nav="contact">Contact</a>
+                <a href="resume.html?print=1" class="p-nav-btn">Print Resume PDF</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="p-page-main">
+        <div class="container">
+            <div class="p-toolbar">
+                <div>
+                    <span class="p-eyebrow">Connect</span>
+                    <h1>Contact Prashanth P</h1>
+                    <p class="p-lead">Open to internship opportunities, Python &amp; AI project collaborations, and web development discussions.</p>
+                </div>
+            </div>
+
+            <div class="c-grid">
+                <div class="c-info">
+                    <div class="p-card">
+                        <span class="c-label">Email</span>
+                        <h3><a href="mailto:prashu333999@gmail.com">prashu333999@gmail.com</a></h3>
+                        <p>Direct email for internships and academic projects.</p>
+                    </div>
+
+                    <div class="p-card">
+                        <span class="c-label">Phone</span>
+                        <h3>[Add Phone Number]</h3>
+                        <p>Update with your contact number when ready.</p>
+                    </div>
+
+                    <div class="p-card">
+                        <span class="c-label">Location</span>
+                        <h3>Bengaluru, Karnataka, India</h3>
+                        <p>Sir M. Visvesvaraya Institute of Technology (Sir MVIT)</p>
+                    </div>
+
+                    <div class="p-card">
+                        <span class="c-label">Developer Profiles</span>
+                        <div class="c-socials">
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="c-soc-btn">
+                                <strong>GitHub</strong>
+                                <small>[Add your GitHub URL]</small>
+                            </a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="c-soc-btn">
+                                <strong>LinkedIn</strong>
+                                <small>[Add your LinkedIn URL]</small>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-card">
+                    <h2>Send a Message</h2>
+                    <p class="c-sub">Validated client-side via jQuery 3.7.1.</p>
+
+                    <div id="contactSuccess" class="c-success" hidden role="status"></div>
+
+                    <form id="contactForm" novalidate class="c-form">
+                        <div class="c-field">
+                            <label for="cName">Your Name *</label>
+                            <input type="text" id="cName" placeholder="Enter your name" required>
+                            <span class="c-err" id="err_cName"></span>
+                        </div>
+                        <div class="c-field">
+                            <label for="cEmail">Email Address *</label>
+                            <input type="email" id="cEmail" placeholder="Enter your email address" required>
+                            <span class="c-err" id="err_cEmail"></span>
+                        </div>
+                        <div class="c-field">
+                            <label for="cSubject">Subject *</label>
+                            <input type="text" id="cSubject" placeholder="Internship / Collaboration" required>
+                            <span class="c-err" id="err_cSubject"></span>
+                        </div>
+                        <div class="c-field">
+                            <label for="cMessage">Message *</label>
+                            <textarea id="cMessage" rows="4" placeholder="Write your message (minimum 10 characters)..." required></textarea>
+                            <span class="c-err" id="err_cMessage"></span>
+                        </div>
+                        <button type="submit" class="btn btn-cyan btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="p-footer no-print">
+        <div class="container p-footer-inner">
+            <div><strong>Prashanth P</strong> &mdash; Exploring Code, Intelligence &amp; Web Systems.</div>
+            <div class="p-footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>&copy; <span class="js-current-year">2026</span> Prashanth P.</div>
+        </div>
+    </footer>
+
+    <button type="button" id="scrollTopBtn" class="p-scroll-top no-print" aria-label="Scroll to top">&uarr;</button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
